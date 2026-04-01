@@ -1,23 +1,22 @@
-function SongCard({ title, artist, image }) {
+function SongCard({ title, artist, image, onPlay }) {
   return (
-    <div style={{
-      background: '#282828',
-      borderRadius: '8px',
-      padding: '0.5rem',
-      display: 'flex',
-      alignItems: 'center',
-      gap: '0.75rem',
-      color: '#fff'
-    }}>
+    <div
+      onClick={onPlay}
+      style={{
+        background: '#282828',
+        borderRadius: '8px',
+        padding: '0.5rem',
+        display: 'flex',
+        alignItems: 'center',
+        gap: '0.75rem',
+        color: '#fff',
+        cursor: onPlay ? 'pointer' : 'default'
+      }}
+    >
       <img
         src={image}
         alt={title}
-        style={{
-          width: '50px',
-          height: '50px',
-          borderRadius: '4px',
-          objectFit: 'cover'
-        }}
+        style={{ width: '50px', height: '50px', borderRadius: '4px', objectFit: 'cover' }}
       />
       <div>
         <p style={{ margin: 0, fontWeight: 'bold', fontSize: '0.85rem' }}>{title}</p>

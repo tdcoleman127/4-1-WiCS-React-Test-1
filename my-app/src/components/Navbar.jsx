@@ -17,6 +17,7 @@ function Navbar() {
     }}>
       <Link to="/"         style={{ color: 'var(--accent)', fontSize: '1.2rem' }}>🏠</Link>
       <Link to="/playlist" style={{ color: 'var(--accent)', fontSize: '1.2rem' }}>📋</Link>
+      <Link to="/player"   style={{ color: 'var(--accent)', fontSize: '1.2rem' }}>🎵</Link>
       <Link to="/add"      style={{ color: 'var(--accent)', fontSize: '1.2rem' }}>➕</Link>
     </nav>
   )
