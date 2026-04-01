@@ -1,3 +1,5 @@
+// Starter Code
+
 function SongCard({ title, artist, image, onPlay }) {
   return (
     <div
@@ -22,6 +24,9 @@ function SongCard({ title, artist, image, onPlay }) {
         <p style={{ margin: 0, fontWeight: 'bold', fontSize: '0.85rem' }}>{title}</p>
         <p style={{ margin: 0, color: '#aaa', fontSize: '0.75rem' }}>{artist}</p>
       </div>
+
+      {/* Add info for the image and song title for a song card */}
+      {/* Add song title and artist details for song card */}
     </div>
   )
 }

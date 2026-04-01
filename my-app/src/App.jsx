@@ -1,3 +1,5 @@
+// Starter Code
+
 import { useState } from 'react'
 import { Routes, Route } from 'react-router-dom'
 import Navbar       from './components/Navbar'
@@ -25,10 +27,8 @@ function App() {
     <>
       <Navbar />
       <Routes>
-        <Route path="/"         element={<HomePage     songs={songs} setCurrentTrack={setCurrentTrack} />} />
-        <Route path="/playlist" element={<PlaylistPage songs={songs} setCurrentTrack={setCurrentTrack} />} />
-        <Route path="/player"   element={<PlayerPage   songs={songs} setCurrentTrack={setCurrentTrack} />} />
-        <Route path="/add"      element={<AddSongPage  addSong={addSong} />} />
+        {/* Add Route components for HomePage, PlaylistPage, PlayerPage, and AddSongPage, all with props */}
+        {/* The first three should have songs and setCurrentTrack as props, AddSongPage only has addSong passed as a prop */}
       </Routes>
       <SongPlayer trackId={currentTrack} />
     </>

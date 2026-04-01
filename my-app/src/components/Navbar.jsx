@@ -1,3 +1,5 @@
+// Starter Code
+
 import { Link } from 'react-router-dom'
 
 function Navbar() {
@@ -15,10 +17,7 @@ function Navbar() {
       height: '100vh',
       width: '50px'
     }}>
-      <Link to="/"         style={{ color: 'var(--accent)', fontSize: '1.2rem' }}>🏠</Link>
-      <Link to="/playlist" style={{ color: 'var(--accent)', fontSize: '1.2rem' }}>📋</Link>
-      <Link to="/player"   style={{ color: 'var(--accent)', fontSize: '1.2rem' }}>🎵</Link>
-      <Link to="/add"      style={{ color: 'var(--accent)', fontSize: '1.2rem' }}>➕</Link>
+      {/* Add default Link components to Navbar for Home, Playlist, Song Player, and Add Song pages */}
     </nav>
   )
 }

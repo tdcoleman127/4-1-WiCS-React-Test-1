@@ -1,3 +1,5 @@
+// Starter Code
+
 import { Link } from 'react-router-dom'
 import SongCard from '../components/SongCard'
 
@@ -7,15 +9,7 @@ function HomePage({ songs, setCurrentTrack }) {
       <h2 style={{ color: '#fff' }}>Make Your Mix</h2>
 
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
-        {songs.map((song) => (
-          <SongCard
-            key={song.id}
-            title={song.title}
-            artist={song.artist}
-            image={song.image}
-            onPlay={() => setCurrentTrack(song.trackId)}
-          />
-        ))}
+        {/* Create mapper for SongCard and add details via props */}
       </div>
 
       <Link to="/add">

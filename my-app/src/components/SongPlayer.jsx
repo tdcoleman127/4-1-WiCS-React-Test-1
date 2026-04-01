@@ -1,3 +1,5 @@
+// Starter Code
+
 import { useState, useEffect } from 'react'
 
 function SongPlayer({ trackId }) {
@@ -46,15 +48,10 @@ function SongPlayer({ trackId }) {
           >▶</button>
         </div>
       ) : (
-        <iframe
-          key={trackId}
-          src={`https://www.youtube.com/embed/${trackId}?autoplay=1`}
-          width="100%"
-          height="250"
-          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-          allowFullScreen
-          style={{ border: 'none', display: 'block' }}
-        />
+
+        {/* Add iFrame functionality to play song from YouTube
+         at the bottom of the screen */}
+
       )}
     </div>
   )

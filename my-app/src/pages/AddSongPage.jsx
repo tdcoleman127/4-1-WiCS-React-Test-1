@@ -1,3 +1,5 @@
+// Starter Code
+
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 
@@ -28,25 +30,8 @@ function AddSongPage({ addSong }) {
     <main style={{ padding: '1.5rem', marginLeft: '70px', maxWidth: '400px', paddingBottom: '270px' }}>
       <h2 style={{ color: '#fff' }}>Add Your Song</h2>
 
-      <label style={{ color: '#aaa', display: 'block', marginBottom: '1rem' }}>
-        Title:
-        <input style={inputStyle} value={title} onChange={(e) => setTitle(e.target.value)} />
-      </label>
+      {/* Insert labels for song details here! */}
 
-      <label style={{ color: '#aaa', display: 'block', marginBottom: '1rem' }}>
-        Artist:
-        <input style={inputStyle} value={artist} onChange={(e) => setArtist(e.target.value)} />
-      </label>
-
-      <label style={{ color: '#aaa', display: 'block', marginBottom: '1rem' }}>
-        Photo Cover Image Link:
-        <input style={inputStyle} value={image} onChange={(e) => setImage(e.target.value)} />
-      </label>
-
-      <label style={{ color: '#aaa', display: 'block', marginBottom: '0.25rem' }}>
-        YouTube Video ID:
-        <input style={inputStyle} value={trackId} onChange={(e) => setTrackId(e.target.value)} />
-      </label>
       <p style={{ color: '#555', fontSize: '0.72rem', marginTop: '0.25rem', marginBottom: '1.5rem' }}>
         From a YouTube URL — e.g. youtube.com/watch?v=<strong style={{ color: 'var(--accent)' }}>pqFXWcgDbsY</strong>
       </p>
@@ -62,6 +47,7 @@ function AddSongPage({ addSong }) {
       }}>
         + Add Song
       </button>
+      {/* Create add song button */}
     </main>
   )
 }
